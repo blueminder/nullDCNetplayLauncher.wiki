@@ -13,4 +13,6 @@ Any drop-in replacement that improves on what we have will gladly be supported b
 ## Launcher
 Back in May 2020, based on the initial Windows Form & controller assignment script by **MarioBrotha** on [FGC Arcadia](https://discord.com/invite/KczAkRr), **blueminder** started constructing a launcher to simplify P2P connections. From there, development has grown to make it a general-purpose API with command-line options for any lobbies or launchers that wish to support this NAOMI or Atomiswave games with this netplay method. It is currently a part of the newest Fightcade 2 beta and actively being tested with their networking and matchmaking running alongside the regular launcher itself.
 
+The launcher includes a simplified flow for tasks like controller setup, file validation, detecting delay based on opponent's IP, network assignment, and modifying nullDC's configuration files, as well as making qkoJAMMA behave, with its many quirks. Much of the launcher code can be repurposed for other emulators that require similar functionality pretty easy.
+
 Launcher assistance and optimizations have been provided by the FGC Arcadia community as a whole, with special thanks to **RossenX** and **Labreezy** for aiding in research and making improvements. If there are any improvements you would like to make, feel free to add any Pull Requests on the project.
