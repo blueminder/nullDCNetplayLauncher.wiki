@@ -11,3 +11,4 @@ Source code is unavailable, but we are working on reversing this plugin to make 
 ## Launcher
 Back in May, based on the initial Windows Form & controller assignment script by **MarioBrotha** on [FGC Arcadia](https://discord.com/invite/KczAkRr), I started constructing a launcher to simplify P2P connections. From there, development has grown to make it a general-purpose API with command-line options for any lobbies or launchers that wish to support this netplay method. It is currently a part of the newest Fightcade 2 beta and actively being tested with their networking and matchmaking taking the lead.
 
+Launcher assistance and optimizations have been provided by the FGC Arcadia community as a whole, with special thanks to **RossenX** and **Labreezy** for aiding in research and making improvements. If there are any improvements you would like to make, feel free to add any Pull Requests on the project.
